@@ -3,14 +3,14 @@ By setting the start irrigation time and irrigation duration on the controller, 
 Irrigation is carried out by setting the upper and lower limits of soil moisture content thresholds; Irrigation based on crop evapotranspiration ETc; Or irrigate according to the temperature of the crop canopy.
 There is also a machine learning method that uses weather data analysis to predict future precipitation, fully utilizing the amount of rainfall, and using algorithms to find and select the appropriate irrigation amount.
 The recommended smart irrigation here is to establish a crop digital twin model, simulate the changes in water and nutrients in the soil and crops, optimize the timing and quantity of irrigation and fertilization decisions, and simulate future yields during decision-making to maximize crop yields.
-** The past irrigation water quantity decisions were based on crop water consumption:**
+### The past irrigation water quantity decisions were based on crop water consumption:
 The water consumption of crops is not the only basis for irrigation: when some crops are short of water, agronomists may not advocate irrigation due to the need to improve crop quality (water-saving irrigation).
 The accuracy of crop water consumption monitoring sensors is insufficient, and the sensor signal data lags, resulting in deviation in the calculation of irrigation amount.
-**** The past irrigation water volume was calculated based on the following assumptions:
+### The past irrigation water volume was calculated based on the following assumptions:
 The calculation formula is based on sufficient irrigation conditions or when the potential water supply is sufficient.
 According to the results of perennial or N-year meteorological conditional probability analysis, the irrigation water consumption of farmland (commonly used in irrigation area water analysis) is not the amount of crop irrigation.
 picture
-**** At the same time, none of the above methods can truly consider the issue of water stress:
+### At the same time, none of the above methods can truly consider the issue of water stress:
 Regulated deficit irrigation: According to the genetic and ecological characteristics of crops, water stress is applied at a certain stage of crop growth to affect the physiological and biochemical processes of crops, improve the quality of crop products, and improve water utilization efficiency.
 Insufficient water supply: Due to limited inflow, it is necessary to reduce crop irrigation according to the inflow, and at the same time, how to ensure that yield does not decrease to maintain or increase crop yield.
 With the establishment of crop digital models, more thinking can be truly directed towards intelligent irrigation. How to solve irrigation problems that cannot be achieved by setting switch thresholds on sensors under various influencing factors and different water requirements in multiple phenological periods is a complex decision-making process influenced by multiple factors.
@@ -19,7 +19,7 @@ The foundation of irrigation decision-making based on twin models is the mathema
 Correction of crop model parameters. Sometimes it involves dynamically modifying parameters to adapt the model to local varieties and planting habits.
 The application of crop irrigation. The purpose of establishing the model is for irrigation and fertilization, and it is necessary to adjust the irrigation and fertilization amount of crops based on the water and fertilizer requirements during their growth period.
 Digital intelligent water and fertilizer decision-making, based on crop digital models, analyzes the laws of crop water and fertilizer requirements, and constructs a dynamic water and fertilizer decision-making model. For example, considering the characteristics of different irrigation methods, different modes of centralized irrigation and fertilization during critical growth periods are developed, and small amounts of multiple fertilization and irrigation based on crop water and fertilizer requirements are used. Optimization of irrigation decision-making, using big data analysis to find the optimal irrigation and fertilization plan.
-**** The irrigation decision-making method based on digital models involves the following steps:
+### The irrigation decision-making method based on digital models involves the following steps:
 Identify the key watering date (such as DVS=1 or a nearby period).
 Fertilize and irrigate on critical dates, with reasonable fertilization and sufficient irrigation.
 Adjust the amount of fertilizer application to allow the crops to fully absorb and reduce residues.
